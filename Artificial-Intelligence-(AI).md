@@ -1,1 +1,1 @@
-Artificial intelligence is the intelligence of machines or software, as opposed to the intelligence of humans or other animals.
+Artificial intelligence (AI) is a wide-ranging branch of computer science concerned with building smart machines capable of performing tasks that typically require human intelligence. While AI is an interdisciplinary science with multiple approaches, advancements in  and [deep learning}, in particular, are creating a paradigm shift in virtually every sector of the tech industry.
